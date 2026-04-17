@@ -1,0 +1,12 @@
+# ESP-IDF gitignore
+build/
+sdkconfig
+sdkconfig.old
+.cache/
+.vscode/ipch/
+.vscode/msvc/
+.vscode/vscode-esp-idf/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+dependencies.lock
