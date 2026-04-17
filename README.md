@@ -23,7 +23,7 @@ A high-performance Matrix Multiplication demonstration for ESP32, featuring para
 ### Cloning the Project
 
 ```bash
-git clone https://github.com/yourusername/MatrixMultiplication.git
+git clone https://github.com/Fuad123yuriygie/MatrixMultiplication.git
 cd MatrixMultiplication
 ```
 
